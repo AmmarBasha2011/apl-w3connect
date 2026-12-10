@@ -1,20 +1,20 @@
 {
-  "name": "w3connect",
-  "package": "w3connect",
-  "version": "1.0.0",
-  "title": "مكتبة w3connect للغة APL",
-  "description": "مكتبة w3connect للغة APL. كلمات عربية للغة APL تلف حزمة w3connect.",
-  "entry": "w3connect_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "w3connect"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "w3connect"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-w3connect"
+ "name": "w3connect",
+ "package": "w3connect",
+ "version": "1.0.0",
+ "title": "مكتبة w3connect للغة APL",
+ "description": "خزنة مفاتيح تشفير لوكلاء المحادثة بأسماء عربية: العناوين والصلاحيات.",
+ "entry": "w3connect_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "w3connect"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "w3connect"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-w3connect"
 }
