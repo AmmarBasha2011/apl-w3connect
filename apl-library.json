@@ -1,20 +1,21 @@
 {
- "name": "w3connect",
- "package": "w3connect",
- "version": "1.0.0",
- "title": "مكتبة w3connect للغة APL",
- "description": "خزنة مفاتيح تشفير لوكلاء المحادثة بأسماء عربية: العناوين والصلاحيات.",
- "entry": "w3connect_funcs.py",
- "license": "PSF-2.0",
- "python": ">=3.9",
- "requires": [
-  "w3connect"
- ],
- "libraries": [],
- "keywords": [
-  "apl",
-  "arabic",
-  "w3connect"
- ],
- "homepage": "https://github.com/AmmarBasha2011/apl-w3connect"
+  "name": "w3connect",
+  "package": "w3connect",
+  "version": "1.0.0",
+  "title": "مكتبة w3connect للغة APL",
+  "description": "خزنة مفاتيح تشفير لوكلاء المحادثة بأسماء عربية: العناوين والصلاحيات. cryptography (~3 MB) is ours, not upstream's: the distribution's own metadata does not declare it and the import names it.",
+  "entry": "w3connect_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "w3connect",
+    "cryptography"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "w3connect"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-w3connect"
 }
