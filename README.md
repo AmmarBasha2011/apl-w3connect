@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة w3connect للغة APL
 
 مكتبة w3connect للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `w3connect`.
